@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecom Magic Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">Ecom Magic <span>AI</span></div>
+      <nav>
+        <p class="section">Acceso Rápido</p>
+        <a class="item">Generador de Anuncios</a>
+        <a class="item active">Generador de Landings</a>
+        <p class="section">Herramientas</p>
+        <a class="item">Meta Ads Spy</a>
+        <a class="item">Google Ads Spy</a>
+        <a class="item">TikTok Shop Spy</a>
+        <a class="item">Análisis Financiero</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <h1>Generador de Landings</h1>
+        <button class="tutorial">Ver Tutorial</button>
+      </header>
+
+      <section class="panel">
+        <div class="panel-title">Escurridor</div>
+        <p class="subtitle">Genera secciones profesionales para landing pages</p>
+
+        <div class="form-grid">
+          <button class="template-drop" id="openModal">Seleccionar Plantilla</button>
+          <div class="photo-grid">
+            <div class="photo">Imagen 1</div>
+            <div class="photo">Imagen 2</div>
+            <div class="photo">Imagen 3</div>
+          </div>
+        </div>
+
+        <div class="row">
+          <select><option>Instagram Cuadrado (1080x1080)</option></select>
+          <select><option>Español</option></select>
+        </div>
+
+        <button class="generate">Generar Sección</button>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal hidden" id="modal">
+    <div class="dialog">
+      <div class="dialog-head">
+        <h3>Landing Section Templates</h3>
+        <button id="closeModal">✕</button>
+      </div>
+      <div class="tabs" id="tabs"></div>
+      <div class="gallery" id="gallery"></div>
+      <div class="dialog-actions">
+        <button class="btn ghost" id="cancel">Cancelar</button>
+        <button class="btn">Use Template</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
