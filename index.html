@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecom Magic Clone - Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>Ecom Magic <span>AI</span></h1>
+    <nav>
+      <button class="nav-item active" data-tab="templates">Generador de Landings</button>
+      <button class="nav-item" data-tab="inputs">Configuración</button>
+      <button class="nav-item" data-tab="preview">Vista previa</button>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header>
+      <h2>Generador de Secciones</h2>
+      <button id="generateBtn">Generar Sección</button>
+    </header>
+
+    <section id="templates" class="panel active">
+      <h3>Plantillas</h3>
+      <div class="grid" id="templateGrid"></div>
+    </section>
+
+    <section id="inputs" class="panel">
+      <h3>Datos del producto</h3>
+      <div class="form-grid">
+        <label>Nombre del producto<input id="productName" placeholder="Ej: Glycofuse" /></label>
+        <label>Ángulo de venta<textarea id="angle" rows="3" placeholder="Beneficio principal"></textarea></label>
+        <label>Avatar / Público<textarea id="avatar" rows="3" placeholder="A quién va dirigido"></textarea></label>
+        <label>Problema que resuelve<textarea id="problem" rows="3" placeholder="Dolor específico"></textarea></label>
+      </div>
+    </section>
+
+    <section id="preview" class="panel">
+      <h3>Resultado generado</h3>
+      <article id="resultCard" class="result-card empty">
+        <p>No hay secciones generadas todavía.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
